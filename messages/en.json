@@ -1,0 +1,53 @@
+{
+  "Nav": {
+    "label": "เมนูหลัก",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "ติดต่อ",
+    "openMenu": "เปิดเมนู",
+    "closeMenu": "ปิดเมนู",
+    "language": "เปลี่ยนภาษา"
+  },
+  "Hero": {
+    "greeting": "สวัสดีครับ ผมปอนด์",
+    "role": "Frontend Developer",
+    "tagline": "ที่พร้อมเติบโตสู่ Fullstack",
+    "intro": "[mock] เริ่มจากฝึกงานที่ [ชื่อบริษัท] แล้วได้รับงาน Freelance ต่อจากทีมเดิม ถนัด React และ TypeScript และชอบทำหน้าเว็บที่ใช้ง่ายบนทุกอุปกรณ์",
+    "viewWork": "ดูผลงาน",
+    "resume": "ดาวน์โหลด Resume",
+    "photoAlt": "รูปของปอนด์"
+  },
+  "Skills": {
+    "title": "Skills",
+    "filterLabel": "filterSkill",
+    "all": "All",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "tool": "Tool"
+  },
+  "Projects": {
+    "title": "Projects",
+    "viewDetails": "View details",
+    "hideDetails": "Hide details",
+    "close": "Close details",
+    "liveSite": "Live site",
+    "sourceCode": "Source code",
+    "problem": "The problem",
+    "whatIDid": "What I did",
+    "result": "Result",
+    "coverPlaceholder": "[Screenshot 16:10]",
+    "coverAlt": "Screenshot of {title}"
+  },
+  "Footer": {
+    "label": "Footer",
+    "tagline": "Frontend Developer growing into Fullstack",
+    "menu": "Menu",
+    "contact": "Contact",
+    "social": "Social",
+    "rights": "© {year} {name}. All rights reserved.",
+    "builtWith": "Built with Next.js and Tailwind CSS",
+    "backToTop": "Back to top"
+  }
+}

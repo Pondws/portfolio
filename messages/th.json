@@ -1,0 +1,57 @@
+{
+  "Nav": {
+    "label": "เมนูหลัก",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "ติดต่อ",
+    "openMenu": "เปิดเมนู",
+    "closeMenu": "ปิดเมนู",
+    "language": "เปลี่ยนภาษา"
+  },
+  "Hero": {
+    "greeting": "สวัสดีครับ ผมปอนด์",
+    "role": "Frontend Developer",
+    "tagline": "ที่พร้อมเติบโตสู่ Fullstack",
+    "intro": "[mock] เริ่มจากฝึกงานที่ [ชื่อบริษัท] แล้วได้รับงาน Freelance ต่อจากทีมเดิม ถนัด React และ TypeScript และชอบทำหน้าเว็บที่ใช้ง่ายบนทุกอุปกรณ์",
+    "viewWork": "ดูผลงาน",
+    "resume": "ดาวน์โหลด Resume",
+    "photoAlt": "รูปของปอนด์"
+  },
+  "Github": {
+    "eyebrow": "อัปเดตจาก GitHub",
+    "title": "กำลังทำอยู่ตอนนี้",
+    "sample": "ข้อมูลตัวอย่าง",
+    "contributions": "{count, number} contributions ใน 6 เดือนที่ผ่านมา",
+    "updated": "อัปเดต {date}",
+    "less": "น้อย",
+    "more": "มาก"
+  },
+  "Skills": {
+    "title": "ทักษะ",
+    "filterLabel": "กรองทักษะ",
+    "all": "ทั้งหมด",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "tool": "เครื่องมือ"
+  },
+  "Projects": {
+    "title": "ผลงาน",
+    "liveSite": "ดูเว็บไซต์",
+    "sourceCode": "ดูซอร์สโค้ด",
+    "coverPlaceholder": "[ภาพหน้าจอ 16:10]",
+    "coverAlt": "ภาพหน้าจอของ {title}",
+    "seeAll": "ดูทั้งหมดบน GitHub"
+  },
+  "Footer": {
+    "label": "ส่วนท้าย",
+    "tagline": "Frontend Developer ที่พร้อมเติบโตสู่ Fullstack",
+    "menu": "เมนู",
+    "contact": "ติดต่อ",
+    "social": "โซเชียล",
+    "rights": "© {year} {name} สงวนลิขสิทธิ์",
+    "builtWith": "สร้างด้วย Next.js และ Tailwind CSS",
+    "backToTop": "กลับขึ้นด้านบน"
+  }
+}

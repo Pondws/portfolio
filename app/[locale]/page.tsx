@@ -1,0 +1,13 @@
+import { Hero } from "@/components/sections/hero";
+import { Projects } from "@/components/sections/project";
+import { Skills } from '@/components/sections/skills';
+
+export default async function HomePage() {
+  return (
+    <main className="container flex flex-col gap-12">
+      <Hero />
+      <Skills />
+      <Projects />
+    </main>
+  );
+}
