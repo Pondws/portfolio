@@ -25,7 +25,6 @@ export async function Experience() {
 
             return (
               <li key={`${item.company}-${item.start}`} className="flex gap-5 sm:gap-8">
-                {/* เส้น timeline: จุด + เส้นลากลงไปหารายการถัดไป */}
                 <div className="flex flex-col items-center" aria-hidden>
                   <span
                     className={cn(
