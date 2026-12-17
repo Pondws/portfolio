@@ -28,6 +28,21 @@ export interface Profile {
   linkedin: string;
 }
 
+export type AboutFactId = 'experience' | 'learning' | 'location' | 'education' | 'goal';
+
+export interface AboutFact {
+  id: AboutFactId;
+  value?: LocalizedText;
+  detail: LocalizedText;
+  stack?: string[];
+}
+
+export interface About {
+  lead: LocalizedText;
+  body: LocalizedText;
+  facts: AboutFact[];
+}
+
 export type SkillCategory = 'frontend' | 'backend' | 'tool';
 
 export interface Skill {

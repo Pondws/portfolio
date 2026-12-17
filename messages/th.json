@@ -28,6 +28,17 @@
     "less": "น้อย",
     "more": "มาก"
   },
+  "About": {
+    "title": "เกี่ยวกับผม",
+    "stackLabel": "เทคโนโลยีที่กำลังเรียนรู้",
+    "facts": {
+      "experience": "ประสบการณ์",
+      "learning": "กำลังเรียนรู้",
+      "location": "อยู่ที่",
+      "education": "การศึกษา",
+      "goal": "เป้าหมาย"
+    }
+  },
   "Skills": {
     "title": "ทักษะ",
     "filterLabel": "กรองทักษะ",

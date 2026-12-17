@@ -29,10 +29,10 @@ export async function Experience() {
                   <span
                     className={cn(
                       'mt-1.5 size-4 shrink-0 rounded-full',
-                      current ? 'bg-primary ring-4 ring-primary/20' : 'border-2 border-border bg-card',
+                      current ? 'bg-primary ring-4 ring-primary/20' : 'border-2 border-primary bg-card',
                     )}
                   />
-                  {!last && <span className="mt-2 w-0.5 flex-1 bg-border" />}
+                  {!last && <span className="mt-2 w-0.5 flex-1 bg-primary" />}
                 </div>
 
                 <div className={cn('grid flex-1 gap-3 lg:grid-cols-12 lg:gap-8', !last && 'pb-10')}>
