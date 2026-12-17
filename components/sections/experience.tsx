@@ -8,7 +8,6 @@ export async function Experience() {
   const [t, format] = await Promise.all([getTranslations('Experience'), getFormatter()]);
   const locale = (await getLocale()) as Locale;
 
-  // '2026-03' → 'มี.ค. 2569' หรือ 'Mar 2026'
   const month = (ym: string) =>
     format.dateTime(new Date(`${ym}-01T00:00:00Z`), { month: 'short', year: 'numeric', timeZone: 'UTC' });
 
