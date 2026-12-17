@@ -49,6 +49,21 @@
     "present": "ปัจจุบัน",
     "current": "ทำอยู่ตอนนี้"
   },
+  "Contact": {
+    "title": "ติดต่อ",
+    "heading": "สนใจร่วมงานกัน คุยกับผมได้เลยครับ",
+    "description": "[mock] ตอนนี้กำลังมองหางานตำแหน่ง Frontend, Fullstack หรือ Junior Backend ส่งข้อความมาได้ทางฟอร์มหรืออีเมล ผมตอบกลับภายใน 1–2 วันทำการ",
+    "formTitle": "ส่งข้อความ",
+    "name": "ชื่อผู้ติดต่อ",
+    "namePlaceholder": "ชื่อ-นามสกุล",
+    "company": "บริษัท",
+    "companyPlaceholder": "ชื่อบริษัท (ไม่บังคับ)",
+    "email": "อีเมล",
+    "emailPlaceholder": "name@company.com",
+    "message": "รายละเอียด",
+    "messagePlaceholder": "ตำแหน่งงานที่เปิดรับและรายละเอียดเพิ่มเติม",
+    "send": "ส่งข้อความ"
+  },
   "Footer": {
     "label": "ส่วนท้าย",
     "tagline": "Frontend Developer ที่พร้อมเติบโตสู่ Fullstack",
