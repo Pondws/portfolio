@@ -19,6 +19,17 @@
     "resume": "ดาวน์โหลด Resume",
     "photoAlt": "รูปของปอนด์"
   },
+  "About": {
+    "title": "About me",
+    "stackLabel": "Technologies I'm learning",
+    "facts": {
+      "experience": "Experience",
+      "learning": "Currently learning",
+      "location": "Location",
+      "education": "Education",
+      "goal": "Career goal"
+    }
+  },
   "Skills": {
     "title": "Skills",
     "filterLabel": "filterSkill",
