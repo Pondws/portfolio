@@ -1,3 +1,4 @@
+import { Experience } from "@/components/sections/experience";
 import { Hero } from "@/components/sections/hero";
 import { Projects } from "@/components/sections/project";
 import { Skills } from '@/components/sections/skills';
@@ -8,6 +9,7 @@ export default async function HomePage() {
       <Hero />
       <Skills />
       <Projects />
+      <Experience />
     </main>
   );
 }

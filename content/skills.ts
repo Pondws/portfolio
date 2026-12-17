@@ -3,7 +3,7 @@ import type { Skill } from '@/types/content';
 export const skills: Skill[] = [
   // Frontend
   { name: 'HTML', category: 'frontend', icon: 'SiHtml5' },
-  { name: 'CSS', category: 'frontend', icon: 'SiCss' },
+  { name: 'CSS', category: 'frontend', icon: 'FaCss3Alt' },
   { name: 'JavaScript', category: 'frontend', icon: 'SiJavascript' },
   { name: 'TypeScript', category: 'frontend', icon: 'SiTypescript' },
   { name: 'React', category: 'frontend', icon: 'SiReact' },
@@ -14,8 +14,7 @@ export const skills: Skill[] = [
   // Backend
   { name: 'Node.js', category: 'backend', icon: 'SiNodedotjs' },
   { name: 'Express', category: 'backend', icon: 'SiExpress' },
-  { name: 'REST API', category: 'backend', icon: 'Webhook' },
-  { name: 'PostgreSQL', category: 'backend', icon: 'SiPostgresql' },
+  { name: 'PostgreSQL', category: 'backend', icon: 'BiLogoPostgresql' },
   { name: 'Prisma', category: 'backend', icon: 'SiPrisma' },
   // เครื่องมือ
   { name: 'Git', category: 'tool', icon: 'SiGit' },

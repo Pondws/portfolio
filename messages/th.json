@@ -44,6 +44,11 @@
     "coverAlt": "ภาพหน้าจอของ {title}",
     "seeAll": "ดูทั้งหมดบน GitHub"
   },
+  "Experience": {
+    "title": "ประสบการณ์",
+    "present": "ปัจจุบัน",
+    "current": "ทำอยู่ตอนนี้"
+  },
   "Footer": {
     "label": "ส่วนท้าย",
     "tagline": "Frontend Developer ที่พร้อมเติบโตสู่ Fullstack",

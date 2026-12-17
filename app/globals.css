@@ -7,7 +7,7 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
- --font-sans: var(--font-dm-sans), var(--font-noto-thai), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-dm-sans), var(--font-noto-thai), ui-sans-serif, system-ui, sans-serif;
   --font-heading: var(--font-space-grotesk), var(--font-anuphan), ui-sans-serif, sans-serif;
   --font-heading: var(--font-sans);
   --color-sidebar-ring: var(--sidebar-ring);
@@ -46,6 +46,26 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
+
+  /* skill icon */
+  --color-brand-html: oklch(0.625 0.191 35.7);
+  --color-brand-css: oklch(0.537 0.133 247.1);
+  --color-brand-javascript: oklch(0.896 0.182 101.2);
+  --color-brand-typescript: oklch(0.567 0.14 253.3);
+  --color-brand-react: oklch(0.832 0.117 218.7);
+  --color-brand-nextjs: oklch(0 0 0);
+  --color-brand-tailwind: oklch(0.715 0.126 215.2);
+  --color-brand-chakra: oklch(0.619 0.091 193.2);
+  --color-brand-mui: oklch(0.613 0.212 256.3);
+  --color-brand-node: oklch(0.643 0.133 139.4);
+  --color-brand-express: oklch(0 0 0);
+  --color-brand-postgresql: oklch(0.56 0.188 266.4);
+  --color-brand-prisma: oklch(0.335 0.033 260.9);
+  --color-brand-git: oklch(0.649 0.201 32.8);
+  --color-brand-github: oklch(0.206 0 0);
+  --color-brand-postman: oklch(0.706 0.191 39.2);
+  --color-brand-figma: oklch(0.648 0.208 35.7);
+  --color-brand-docker: oklch(0.655 0.161 247.5);
 }
 
 :root {
@@ -121,9 +141,11 @@
   * {
     @apply border-border outline-ring/50;
   }
+
   body {
     @apply bg-background text-foreground;
   }
+
   html {
     @apply font-sans;
   }
