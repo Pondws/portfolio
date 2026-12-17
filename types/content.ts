@@ -33,6 +33,13 @@ export type SkillCategory = 'frontend' | 'backend' | 'tool';
 export interface Skill {
   name: string;
   category: SkillCategory;
-  /** ชื่อไอคอนใน lib/skill-icons.ts เช่น 'SiReact' */
   icon: SkillIconName;
+}
+
+export interface ExperienceItem {
+  company: string;
+  role: LocalizedText;
+  start: string;
+  end?: string;
+  points: LocalizedText[];
 }

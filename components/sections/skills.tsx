@@ -4,6 +4,7 @@ import { Tile } from '@/components/ui/tile';
 import { skills } from '@/content/skills';
 import { skillIcons } from '@/lib/skill-icons';
 import { Skill, SkillCategory } from '@/types/content';
+import { cn } from '@/lib/utils';
 
 const FILTERS = ['all', 'frontend', 'backend', 'tool'] as const;
 type Filter = (typeof FILTERS)[number];
@@ -13,15 +14,14 @@ function skillsFor(filter: Filter) {
 }
 
 function SkillCard({ skill }: { skill: Skill }) {
-  const { Icon, color } = skillIcons[skill.icon];
+  const { Icon, color, className } = skillIcons[skill.icon];
 
   return (
     <Tile
       as="li"
-      style={{ '--brand': color } as React.CSSProperties}
-      className="group flex flex-col items-center gap-3 px-3 py-6 text-center transition-transform"
+      className="flex flex-col items-center gap-3 px-3 py-6 text-center transition-transform hover:-translate-y-0.5"
     >
-      <Icon className="size-8 transition-colors text-(--brand)" aria-hidden />
+      <Icon className={cn('size-8', color, className)} aria-hidden />
       <span className="text-sm font-medium text-foreground sm:text-base">{skill.name}</span>
     </Tile>
   );

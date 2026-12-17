@@ -29,16 +29,16 @@
   },
   "Projects": {
     "title": "Projects",
-    "viewDetails": "View details",
-    "hideDetails": "Hide details",
-    "close": "Close details",
     "liveSite": "Live site",
     "sourceCode": "Source code",
-    "problem": "The problem",
-    "whatIDid": "What I did",
-    "result": "Result",
     "coverPlaceholder": "[Screenshot 16:10]",
-    "coverAlt": "Screenshot of {title}"
+    "coverAlt": "Screenshot of {title}",
+    "seeAll": "ดูทั้งหมดบน GitHub"
+  },
+  "Experience": {
+    "title": "Experience",
+    "present": "Present",
+    "current": "Current"
   },
   "Footer": {
     "label": "Footer",

@@ -1,7 +1,8 @@
 import { MonitorSmartphone, Webhook } from 'lucide-react';
+import { BiLogoPostgresql } from 'react-icons/bi';
+import { FaCss3Alt } from 'react-icons/fa';
 import {
   SiChakraui,
-  SiCss,
   SiDocker,
   SiExpress,
   SiFigma,
@@ -12,7 +13,6 @@ import {
   SiMui,
   SiNextdotjs,
   SiNodedotjs,
-  SiPostgresql,
   SiPostman,
   SiPrisma,
   SiReact,
@@ -22,29 +22,35 @@ import {
 
 type IconComponent = React.ComponentType<{ className?: string }>;
 
-// สีแบรนด์อ้างอิงจาก simple-icons.org ใช้ตอน hover
-export const skillIcons = {
-  SiHtml5: { Icon: SiHtml5, color: '#E34F26' },
-  SiCss: { Icon: SiCss, color: '#663399' },
-  SiJavascript: { Icon: SiJavascript, color: '#F7DF1E' },
-  SiTypescript: { Icon: SiTypescript, color: '#3178C6' },
-  SiReact: { Icon: SiReact, color: '#61DAFB' },
-  SiNextdotjs: { Icon: SiNextdotjs, color: '#000000' },
-  SiTailwindcss: { Icon: SiTailwindcss, color: '#06B6D4' },
-  SiChakraui: { Icon: SiChakraui, color: '#319795' },
-  SiMui: { Icon: SiMui, color: '#007FFF' },
-  SiNodedotjs: { Icon: SiNodedotjs, color: '#5FA04E' },
-  SiExpress: { Icon: SiExpress, color: '#000000' },
-  SiPostgresql: { Icon: SiPostgresql, color: '#4169E1' },
-  SiPrisma: { Icon: SiPrisma, color: '#2D3748' },
-  SiGit: { Icon: SiGit, color: '#F05032' },
-  SiGithub: { Icon: SiGithub, color: '#181717' },
-  SiPostman: { Icon: SiPostman, color: '#FF6C37' },
-  SiFigma: { Icon: SiFigma, color: '#F24E1E' },
-  SiDocker: { Icon: SiDocker, color: '#2496ED' },
-  // ไม่มีโลโก้แบรนด์ ใช้ไอคอนจาก lucide กับสี primary ของเว็บ
-  MonitorSmartphone: { Icon: MonitorSmartphone, color: 'var(--primary)' },
-  Webhook: { Icon: Webhook, color: 'var(--primary)' },
-} satisfies Record<string, { Icon: IconComponent; color: string }>;
+type SkillIcon = {
+  Icon: IconComponent;
+  color: string;
+  className?: string;
+};
 
-export type SkillIconName = keyof typeof skillIcons;
+const icons = {
+  SiHtml5: { Icon: SiHtml5, color: 'text-brand-html' },
+  FaCss3Alt: { Icon: FaCss3Alt, color: 'text-brand-css', className: 'scale-120' },
+  SiJavascript: { Icon: SiJavascript, color: 'text-brand-javascript' },
+  SiTypescript: { Icon: SiTypescript, color: 'text-brand-typescript' },
+  SiReact: { Icon: SiReact, color: 'text-brand-react' },
+  SiNextdotjs: { Icon: SiNextdotjs, color: 'text-brand-nextjs' },
+  SiTailwindcss: { Icon: SiTailwindcss, color: 'text-brand-tailwind' },
+  SiChakraui: { Icon: SiChakraui, color: 'text-brand-chakra' },
+  SiMui: { Icon: SiMui, color: 'text-brand-mui' },
+  SiNodedotjs: { Icon: SiNodedotjs, color: 'text-brand-node' },
+  SiExpress: { Icon: SiExpress, color: 'text-brand-express' },
+  BiLogoPostgresql: { Icon: BiLogoPostgresql, color: 'text-brand-postgresql', className: 'scale-120' },
+  SiPrisma: { Icon: SiPrisma, color: 'text-brand-prisma' },
+  SiGit: { Icon: SiGit, color: 'text-brand-git' },
+  SiGithub: { Icon: SiGithub, color: 'text-brand-github' },
+  SiPostman: { Icon: SiPostman, color: 'text-brand-postman' },
+  SiFigma: { Icon: SiFigma, color: 'text-brand-figma' },
+  SiDocker: { Icon: SiDocker, color: 'text-brand-docker' },
+  MonitorSmartphone: { Icon: MonitorSmartphone, color: 'text-primary' },
+  Webhook: { Icon: Webhook, color: 'text-primary' },
+} satisfies Record<string, SkillIcon>;
+
+export type SkillIconName = keyof typeof icons;
+
+export const skillIcons: Record<SkillIconName, SkillIcon> = icons;
