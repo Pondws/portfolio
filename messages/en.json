@@ -40,6 +40,21 @@
     "present": "Present",
     "current": "Current"
   },
+  "Contact": {
+    "title": "Contact",
+    "heading": "Let’s work together",
+    "description": "[mock] I’m looking for Frontend, Fullstack or Junior Backend roles. Send a message through the form or by email, and I’ll reply within 1–2 business days.",
+    "formTitle": "Send a message",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "company": "Company",
+    "companyPlaceholder": "Company name (optional)",
+    "email": "Email",
+    "emailPlaceholder": "name@company.com",
+    "message": "Message",
+    "messagePlaceholder": "The role and any details",
+    "send": "Send message"
+  },
   "Footer": {
     "label": "Footer",
     "tagline": "Frontend Developer growing into Fullstack",
